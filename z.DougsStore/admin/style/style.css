@@ -1,0 +1,98 @@
+@charset "utf-8";
+/* ------------- globals/general -------------*/
+*{
+	margin: 0;
+	padding: 0;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+html, body{
+	height: 100%;
+	
+}
+
+html {
+	background-image: url(../images/backgradient.png);
+	background-attachment: fixed;
+	background-repeat: repeat;
+	font-size: 62.5%;
+}
+
+img {
+	border: none;
+}	
+
+#wrapper {
+	z-index: -1;
+	min-height: 1020px;
+	width: 1020px;
+	margin: 0 auto;
+	padding: 0px 0px 0px 0px;
+	background-image: url(../images/fullback4.png);
+	background-repeat: repeat-y;
+
+}
+
+#header{
+	background-image: url(../images/header2.png);
+	
+	width: 1020px;
+	height: 260px;
+	
+}
+	
+/* -------------------------- Navigation ---------------------------*/
+	#navigation {
+		margin-left: 60px;
+		padding: 170px 0px 0px 0px;
+	
+		width: 940px;	
+	}
+	
+	#navigation ul{
+		text-align: center;
+	}
+	
+	#navigation ul li {
+		display: inline;
+		
+		margin-right: 5em;
+		
+		list-style: none;
+	}
+	
+	#navigation ul li.last {
+    	margin-right: 0;
+	}
+	
+	 ul #navigation li a {
+	 	padding: 5px 1em;	}
+	
+	#navigation a:link, #navigation a:visited {
+		color: white;
+		font-size: 1.7em;
+		text-decoration: none;
+	}
+	
+	#navigation a:hover{
+	color: #f37221;
+	}
+
+
+/* ---------------------- Content ---------------------*/
+#mainContent{
+    width: 600px;
+    margin: 0 auto;
+}
+
+#footer{
+	padding-top: 60px;
+	clear: both;
+	text-align: center;	
+	z-index: 0;
+	overflow: hidden;
+	height: 30px;
+}
+
+
+

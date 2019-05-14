@@ -1,0 +1,250 @@
+@charset "utf-8";
+/* ------------- globals/general -------------*/
+*{
+	margin: 0;
+	padding: 0;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+html, body{
+	height: 100%;
+	
+}
+
+html {
+	background-image: url(../images/backgradient.png);
+	background-attachment: fixed;
+	background-repeat: repeat;
+	font-size: 62.5%;
+}
+
+img {
+	border: none;
+}	
+
+#wrapper {
+	z-index: -1;
+	min-height: 1020px;
+	width: 1020px;
+	margin: 0 auto;
+	padding: 0px 0px 0px 0px;
+	background-image: url(../images/fullback4.png);
+	background-repeat: repeat-y;
+
+}
+
+#header{
+	background-image: url(../images/header2.png);
+	
+	width: 1020px;
+	height: 260px;
+	
+}
+	
+/* -------------------------- Navigation ---------------------------*/
+	#navigation {
+		margin-left: 60px;
+		padding: 170px 0px 0px 0px;
+	
+		width: 940px;	
+	}
+	
+	#navigation ul{
+		text-align: center;
+	}
+	
+	#navigation ul li {
+		display: inline;
+		
+		margin-right: 5em;
+		
+		list-style: none;
+	}
+	
+	#navigation ul li.last {
+    	margin-right: 0;
+	}
+	
+	 ul #navigation li a {
+	 	padding: 5px 1em;	}
+	
+	#navigation a:link, #navigation a:visited {
+		color: white;
+		font-size: 1.7em;
+		text-decoration: none;
+	}
+	
+	#navigation a:hover{
+	color: #f37221;
+	}
+
+
+/* ---------------------- Content ---------------------*/
+#mainContent {
+	display: inline;
+	float: right;
+	width: 720px;
+	margin-right: 60px;
+}
+#mainContent > p {
+	font-size: 1.5em;
+	margin: 20px 150px 20px 60px;
+}
+
+#mainContent2 {
+    display: block;
+    width: 720px;
+    color:#00FF00;
+    margin-left: 150px;
+}
+
+	/*------------------ Sidebar ---------------*/
+	#sidebar {
+		display: inline;
+		width: 80px;
+		padding: 10px;
+		margin-left: 130px;
+		float: left;
+		border-right: thin solid #999999;
+		border-bottom: thin solid #999999;
+		
+	}
+	
+	#sidebar a {
+		text-decoration: none;
+	}
+	
+	#sidebar ul {
+		list-style-type: none;
+	}
+
+#footer{
+	padding-top: 60px;
+	clear: both;
+	text-align: center;	
+	z-index: 0;
+	overflow: hidden;
+	height: 30px;
+}
+
+
+
+/* ------------------ display categories -------------------------- */
+
+.categories{
+	margin-left: 45px;
+}
+
+
+
+.categories li{
+	display: inline-block;
+	margin: 30px;
+	width: 250px;
+	height: 110px;
+	background-image: url(../images/catback.jpg);
+	background-repeat: repeat-x;
+	-webkit-box-shadow: 10px 10px 10px #9C9C9C;	
+}
+
+.categories p{
+    margin-top: 10px;
+    
+}
+
+.catImage {
+	float: left;
+	margin: 5px 5px 5px 5px;
+}
+
+.catName {
+	font-size: 1.5em;
+	text-align: center;
+}
+
+.catDesc {
+	color: #FFFFFF;
+	text-align: center;
+	font-size: 1.3em;
+}
+
+.categories a{
+	color: #f37221;
+}
+
+/* ------------------ display products -------------------------- */
+
+
+
+.products li{
+	display: inline-block;
+	margin: 0px 30px 20px 30px;
+	width: 250px;
+	height: 110px;
+	background-image: url(../images/catback.jpg);
+	background-repeat: repeat-x;
+	-webkit-box-shadow: 10px 10px 10px #9C9C9C;	
+}
+
+.products p{
+        margin-top: 10px;
+}
+
+.prdctImage {
+	float: left;
+	margin: 5px 5px 5px 5px;
+}
+
+.prdctName{
+	font-size: 1.5em;
+	text-align: center;
+        color: #f37221;
+}
+
+.prdctPrice {
+	color: #FFFFFF;
+	text-align: right;
+	font-size: 1.3em;
+        padding: 10px;
+
+}
+
+.products a {
+	color: #f37221;
+	text-align: center;
+}
+
+/*-----------------------------display single product---------------------------------*/
+
+#specs {
+    width: 300px;
+    float: right;
+    display: inline;
+    margin: 10px 165px 0px 0px;
+    font-size: 1.5em;
+    text-align: right;
+}
+
+#gallery {
+    width: 250px;
+    float: left;
+    display: inline;
+    margin: 0px 0px 15px 0px;
+}
+
+#description {
+    font-size: 1.3em;
+    padding-top: 20px;
+    padding-right: 165px;
+    clear: right;
+}
+
+#buy{
+    float: right;
+    margin-right: 165px;
+}
+
+.feild {
+    font-weight: bold;
+    text-align: left;
+}
