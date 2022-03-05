@@ -25,7 +25,7 @@ if(!isset($_POST['name']) && !isset($_POST['price']) && !is_numeric($_POST['pric
 
            case 'process':
 
-              $p->add_field('business', 'ryanggfx@gmail.com');
+              $p->add_field('business', 'joe@gmail.com');
               $p->add_field('return', $this_script.'?action=success');
               $p->add_field('cancel_return', $this_script.'?action=cancel');
               $p->add_field('notify_url', $this_script.'?action=ipn');
@@ -77,7 +77,7 @@ if(!isset($_POST['name']) && !isset($_POST['price']) && !is_numeric($_POST['pric
 
                  // For this example, we'll just email ourselves ALL the data.
                  $subject = 'Instant Payment Notification - Recieved Payment';
-                 $to = 'ryanggfx@gmail.com';    //  your email
+                 $to = 'joe@gmail.com';    //  your email
                  $body =  "An instant payment notification was successfully recieved\n";
                  $body .= "from ".$p->ipn_data['payer_email']." on ".date('m/d/Y');
                  $body .= " at ".date('g:i A')."\n\nDetails:\n";
